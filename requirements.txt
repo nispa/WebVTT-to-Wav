@@ -2,4 +2,4 @@ webvtt-py
 torch
 argparse
 pydub
-TTS
+git+https://github.com/vibevoice-community/VibeVoice.git
